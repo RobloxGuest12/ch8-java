@@ -44,11 +44,13 @@ public class EmulatorWindow extends JFrame {
         // Create the bottom panel (status and controls)
         createBottomPanel();
 
-        // Pack and show
+                // Pack and show
         pack();
         setLocationRelativeTo(null); // Center on screen
         setResizable(false);
+        setVisible(true);
     }
+
 
     private void createMenuBar() {
         JMenuBar menuBar = new JMenuBar();

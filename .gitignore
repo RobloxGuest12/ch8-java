@@ -1,0 +1,19 @@
+# CHIP-8 Emulator Project Gitignore
+# Built artifacts
+*.jar
+*.class
+target/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Runtime data
+*.log
+*.out
